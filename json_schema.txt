@@ -1,0 +1,404 @@
+Starting full schema analysis of flowdata.csv...
+--- FULL CHATBOT SCHEMA ANALYSIS ---
+
+Analyzed 356 flows and found 12 unique node types.
+=================================================
+✅ Node Type: "list"
+=================================================
+
+Found the following parameters (including nested):
+  - action.button
+  - action.sections.[].id
+  - action.sections.[].rows
+  - action.sections.[].rows.[].description
+  - action.sections.[].rows.[].id
+  - action.sections.[].rows.[].nextId
+  - action.sections.[].rows.[].title
+  - action.sections.[].title
+  - answerValidation.failCount
+  - answerValidation.fallBack
+  - answerValidation.max
+  - answerValidation.min
+  - answerValidation.regex
+  - answerValidation.type
+  - body.text
+  - footer.text
+  - google_sheet_cell_number
+  - google_sheet_column_name
+  - google_sheet_name
+  - have_additional_info
+  - header.text
+  - header.type
+  - id
+  - isRoot
+  - is_domain
+  - is_google_sheet
+  - messages
+  - messages.[].caption
+  - messages.[].data
+  - messages.[].id
+  - messages.[].type
+  - position.x
+  - position.y
+  - type
+  - userInputVariable
+
+=================================================
+✅ Node Type: "simple_question"
+=================================================
+
+Found the following parameters (including nested):
+  - answerValidation.failCount
+  - answerValidation.fallBack
+  - answerValidation.max
+  - answerValidation.min
+  - answerValidation.regex
+  - answerValidation.type
+  - answerValidation.type.name
+  - answerValidation.type.value
+  - google_sheet_cell_number
+  - google_sheet_column_name
+  - google_sheet_name
+  - have_additional_info
+  - id
+  - isRoot
+  - is_google_sheet
+  - maximum_no_of_digits
+  - maximum_value
+  - messages
+  - minimum_no_of_digits
+  - minimum_value
+  - nextId
+  - position.x
+  - position.y
+  - question
+  - type
+  - userInputVariable
+  - validation_type
+
+=================================================
+✅ Node Type: "text"
+=================================================
+
+Found the following parameters (including nested):
+  - id
+  - isRoot
+  - messages
+  - messages.[].caption
+  - messages.[].data
+  - messages.[].id
+  - messages.[].type
+  - nextId
+  - position.x
+  - position.y
+  - type
+
+=================================================
+✅ Node Type: "button"
+=================================================
+
+Found the following parameters (including nested):
+  - action.buttons.[].reply.id
+  - action.buttons.[].reply.nextId
+  - action.buttons.[].reply.title
+  - action.buttons.[].type
+  - answerValidation.failCount
+  - answerValidation.fallBack
+  - answerValidation.max
+  - answerValidation.min
+  - answerValidation.regex
+  - answerValidation.type
+  - body.text
+  - footer.text
+  - google_sheet_cell_number
+  - google_sheet_column_name
+  - google_sheet_name
+  - have_additional_info
+  - id
+  - isRoot
+  - is_domain
+  - is_google_sheet
+  - messages
+  - messages.[].caption
+  - messages.[].data
+  - messages.[].id
+  - messages.[].type
+  - position.x
+  - position.y
+  - type
+  - userInputVariable
+
+=================================================
+✅ Node Type: "google_sheet"
+=================================================
+
+Found the following parameters (including nested):
+  - account_email_id
+  - id
+  - isRoot
+  - nextId
+  - operation
+  - position.x
+  - position.y
+  - sheet_id
+  - sheet_name
+  - spreadsheet_id
+  - spreadsheet_name
+  - type
+  - values.[].column_name
+  - values.[].label
+  - values.[].value
+
+=================================================
+✅ Node Type: "template"
+=================================================
+
+Found the following parameters (including nested):
+  - answer_variable
+  - have_additional_info
+  - id
+  - isRoot
+  - nextId
+  - position.x
+  - position.y
+  - template_data.containerId
+  - template_data.template.body
+  - template_data.template.body_params
+  - template_data.template.buttonArray
+  - template_data.template.buttonArray.[].id
+  - template_data.template.buttonArray.[].phone_number
+  - template_data.template.buttonArray.[].text
+  - template_data.template.buttonArray.[].type
+  - template_data.template.button_params
+  - template_data.template.button_type
+  - template_data.template.carousel_data
+  - template_data.template.carousel_data.cards.[].components.[].text
+  - template_data.template.carousel_data.cards.[].components.[].type
+  - template_data.template.carousel_data.type
+  - template_data.template.carousel_params
+  - template_data.template.category
+  - template_data.template.category_data.category
+  - template_data.template.category_data.id
+  - template_data.template.code
+  - template_data.template.createdAt
+  - template_data.template.footer
+  - template_data.template.header
+  - template_data.template.header_params
+  - template_data.template.header_url
+  - template_data.template.language
+  - template_data.template.language_data.code
+  - template_data.template.language_data.id
+  - template_data.template.language_data.language
+  - template_data.template.preview
+  - template_data.template.projectId
+  - template_data.template.sample_csv_url
+  - template_data.template.status
+  - template_data.template.template_id
+  - template_data.template.template_name
+  - template_data.template.template_type
+  - template_data.template.template_uid
+  - template_data.template.total_params
+  - template_data.template.whole_template_body.category
+  - template_data.template.whole_template_body.category_id
+  - template_data.template.whole_template_body.components.[].text
+  - template_data.template.whole_template_body.components.[].type
+  - template_data.template.whole_template_body.lang_label
+  - template_data.template.whole_template_body.language
+  - template_data.template.whole_template_body.language_id
+  - template_data.template.whole_template_body.name
+  - template_data.template.whole_template_body.type
+  - type
+  - userInputVariable
+
+=================================================
+✅ Node Type: "contact"
+=================================================
+
+Found the following parameters (including nested):
+  - address
+  - answer_variable
+  - country
+  - country_id
+  - department
+  - email
+  - emailType
+  - emailTypeDisplayName
+  - firstName
+  - have_additional_info
+  - id
+  - isRoot
+  - jobTitle
+  - lastName
+  - middleName
+  - nextId
+  - organisation
+  - phoneNumber
+  - pin
+  - position.x
+  - position.y
+  - state
+  - type
+  - userInputVariable
+  - websiteType
+  - websiteTypeDisplayName
+  - websiteUrl
+  - whatsAppNumber
+
+=================================================
+✅ Node Type: "cta"
+=================================================
+
+Found the following parameters (including nested):
+  - answer_variable
+  - body.text
+  - button_label
+  - footer_text
+  - have_additional_info
+  - header_text
+  - id
+  - isRoot
+  - nextId
+  - position.x
+  - position.y
+  - type
+  - url
+  - userInputVariable
+
+=================================================
+✅ Node Type: "location"
+=================================================
+
+Found the following parameters (including nested):
+  - address
+  - answer_variable
+  - body.text
+  - have_additional_info
+  - id
+  - isRoot
+  - latitude
+  - longitude
+  - mode
+  - name
+  - nextId
+  - position.x
+  - position.y
+  - type
+  - userInputVariable
+
+=================================================
+✅ Node Type: "chatGpt"
+=================================================
+
+Found the following parameters (including nested):
+  - account_name
+  - answer_variable
+  - data_samples
+  - data_source
+  - data_source_name
+  - have_additional_info
+  - id
+  - isRoot
+  - messages.[].content
+  - messages.[].role
+  - model_name
+  - nextId
+  - position.x
+  - position.y
+  - task
+  - temperature
+  - total_history_sequence
+  - type
+  - userInputVariable
+
+=================================================
+✅ Node Type: "api"
+=================================================
+
+Found the following parameters (including nested):
+  - active_response_value_insert_variable
+  - active_response_variable_insert_variable
+  - answer_variable
+  - api_method
+  - api_url
+  - authorisation_header
+  - authorisation_header_display_name
+  - condition_check_based_on
+  - condition_check_based_on_display_name
+  - has_refresh_token
+  - have_additional_data_to_send
+  - have_additional_info
+  - header_key
+  - header_value
+  - id
+  - integration_type
+  - integration_type_display_name
+  - isRoot
+  - is_condition_check_required
+  - jwt_token
+  - nextId
+  - position.x
+  - position.y
+  - query_parameters
+  - query_parameters.[].is_static
+  - query_parameters.[].key
+  - query_parameters.[].value
+  - refresh_api_method
+  - refresh_api_url
+  - refresh_request_body_json
+  - refresh_request_form_data
+  - refresh_request_query_param
+  - refresh_request_type
+  - refresh_request_type_display_name
+  - request_fields
+  - request_fields.age_limit
+  - request_fields.candidate_phone_number
+  - request_fields.date_of_birth
+  - request_fields.is_bot_flow_completed
+  - request_fields.mobile
+  - request_fields.project_id
+  - request_fields.req_key
+  - response_additional_data
+  - response_body_content
+  - response_conditions
+  - response_conditions.[].condition
+  - response_conditions.[].condition_display_name
+  - response_conditions.[].id
+  - response_conditions.[].nextId
+  - response_conditions.[].value
+  - response_conditions.[].variable
+  - response_fields
+  - response_type
+  - response_type_display_name
+  - response_variables
+  - send_response_back_to_user
+  - type
+  - userInputVariable
+  - whole_response_variable
+
+=================================================
+✅ Node Type: "catalog"
+=================================================
+
+Found the following parameters (including nested):
+  - answerValidation.failCount
+  - answerValidation.fallBack
+  - answerValidation.max
+  - answerValidation.min
+  - answerValidation.regex
+  - answerValidation.type
+  - catalog_id
+  - catalog_name
+  - have_additional_info
+  - id
+  - isRoot
+  - is_domain
+  - messages
+  - nextId
+  - position.x
+  - position.y
+  - type
+  - userInputVariable
+
+
+
+--- Analysis Complete ---

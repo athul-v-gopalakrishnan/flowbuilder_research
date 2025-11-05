@@ -1,0 +1,293 @@
+{
+  "unknown": {
+    "isRoot": false,
+    "id": "d54d3b77-207f-4ef2-96c1-4f1ec4fe1762",
+    "position": {
+      "x": 304.3760744693391,
+      "y": 711.9630372914661
+    },
+    "have_additional_info": false,
+    "userInputVariable": "",
+    "answer_variable": "",
+    "template_data": {
+      "containerId": "d54d3b77-207f-4ef2-96c1-4f1ec4fe1762",
+      "template": {
+        "createdAt": "2025-03-24T09:39:26.144Z",
+        "projectId": "826",
+        "total_params": null,
+        "button_params": null,
+        "body_params": null,
+        "header_params": null,
+        "buttonArray": null,
+        "button_type": null,
+        "template_id": "10100",
+        "template_uid": "ca5fcc33-937f-40f3-b5e7-93238df66fb3",
+        "template_name": "happyclients1",
+        "sample_csv_url": "https://ats-neoito.s3.amazonaws.com/sample_csvs/10100.csv",
+        "category": "MARKETING",
+        "category_data": {
+          "id": 3,
+          "category": "MARKETING"
+        },
+        "language": "English",
+        "code": "en",
+        "language_data": {
+          "id": 15,
+          "language": "English",
+          "code": "en"
+        },
+        "preview": " 📸 Here are some of our proud achievers! 👇\n ",
+        "template_type": "media_card_carousel",
+        "header": null,
+        "footer": "",
+        "body": "📸 Here are some of our proud achievers! 👇\n",
+        "header_url": null,
+        "status": "approved",
+        "carousel_data": {
+          "type": "carousel",
+          "cards": [
+            {
+              "components": [
+                {
+                  "type": "BODY",
+                  "text": "Our commitment to 100% placement assistance ensures that every student gets the right guidance, from resume building to interview preparation.\n"
+                },
+                {
+                  "type": "HEADER",
+                  "format": "IMAGE",
+                  "url": "https://ats-neoito.s3.amazonaws.com/documents/202503240937008580/DgX_-_Convocation_Thumbnail_2.png",
+                  "example": {
+                    "header_handle": [
+                      "4:RGdYXy1fQ29udm9jYXRpb25fVGh1bWJuYWlsXzIucG5n:aW1hZ2UvcG5n:ARbpt16H2H8N5N9fqXYOMhpX5omV6T0V9QTyXv-A-D9hENEllhyFGHYQOJnr3NXr_4gIgNt0p_pLro2JnGXGNHM4TgINjZ2ytY0AdK3aU_UOBg:e:1743154633:610849918265802:61566763149303:ARasB2B6NlbVDWMs_b8\n4:RGdYXy1fQ29udm9jYXRpb25fVGh1bWJuYWlsXzIucG5n:aW1hZ2UvcG5n:ARaq3L9VqOjhaTkZ5nsD54OH7sE4u5K8lPE2ow1qmTbRdPEddd2Bp1I_F9_pej78LXB5EUTWzGmhaKBKpCqxf4k97XVgN7iKLicFI2Lk7KDONQ:e:1743154633:610849918265802:61566763149303:ARZmBYdXoP070LYsDLc\n4:RGdYXy1fQ29udm9jYXRpb25fVGh1bWJuYWlsXzIucG5n:aW1hZ2UvcG5n:ARa0NPH-fUEqfG0LgDEVaV-9XzTwiTGilPI978GUN_I1rn46Ip-RBgj8SgcFKTfe3rgC8eRICfnsS1Jq5mFAfFkKR8l1giNC6F9DiJdKcnitLA:e:1743154633:610849918265802:61566763149303:ARaoNVxhrjPFa-pfhmg"
+                    ]
+                  }
+                },
+                {
+                  "type": "BUTTONS",
+                  "buttons": [
+                    {
+                      "text": "Apply Now",
+                      "type": "QUICK_REPLY"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "type": "BODY",
+                  "text": "From resume preparation to mock interviews, the guidance helped me land my dream job in just two months.\n"
+                },
+                {
+                  "type": "HEADER",
+                  "format": "IMAGE",
+                  "url": "https://ats-neoito.s3.amazonaws.com/documents/202503240937311280/Artboard_1_%283%29_%281%29.jpg",
+                  "example": {
+                    "header_handle": [
+                      "4:QXJ0Ym9hcmRfMV8oMylfKDEpLmpwZw==:aW1hZ2UvanBlZw==:ARZQRG9MUsWCuXFzVELikywvKEcYRwkZiqkRtdRrlWoV-A80X0jdsz4Tjp7FyW2FWnOybyBGY4b89mrGW2540iNGp6bc2K0y27mYkVzPI7Pu1Q:e:1743154654:610849918265802:61566763149303:ARbnXkzDlHkxEGABnpk"
+                    ]
+                  }
+                },
+                {
+                  "type": "BUTTONS",
+                  "buttons": [
+                    {
+                      "text": "Apply Now",
+                      "type": "QUICK_REPLY"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "type": "BODY",
+                  "text": "The practical exposure and real-world projects gave me the confidence to crack my interviews easily.\n"
+                },
+                {
+                  "type": "HEADER",
+                  "format": "IMAGE",
+                  "url": "https://ats-neoito.s3.amazonaws.com/documents/202503240938168310/Artboard_2_%282%29.jpg",
+                  "example": {
+                    "header_handle": [
+                      "4:QXJ0Ym9hcmRfMl8oMikuanBn:aW1hZ2UvanBlZw==:ARZafg6HUYAww4j-wQrZgv7xBTOAkgapiLAHKvr2RRoMgy8H7rJvw6a7lcLfyghsxCaY4ZpNJBPdGrYDNGWXKk3lTcNdB8ADCDuAg5r_ytTBDQ:e:1743154702:610849918265802:61566763149303:ARaijutOarWMxlO2o3Y"
+                    ]
+                  }
+                },
+                {
+                  "type": "BUTTONS",
+                  "buttons": [
+                    {
+                      "text": "Apply Now",
+                      "type": "QUICK_REPLY"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "type": "BODY",
+                  "text": "The expert trainers, hands-on learning, and placement assistance made all the difference.\n"
+                },
+                {
+                  "type": "HEADER",
+                  "format": "IMAGE",
+                  "url": "https://ats-neoito.s3.amazonaws.com/documents/202503240938485840/Artboard_3_%281%29.jpg",
+                  "example": {
+                    "header_handle": [
+                      "4:QXJ0Ym9hcmRfM18oMSkuanBn:aW1hZ2UvanBlZw==:ARaoq9gH88e8IR2Ezz-oidNsczm2hHrwK4IqgA4pZlgbkcVVpqg3MFKv0TtMtgRYuxoGxcWb-ZkRLO7A9zOltEtitwnVkCLhJUdkDbysK5sUmw:e:1743154734:610849918265802:61566763149303:ARZZe5H3Fu9CVrSpooE"
+                    ]
+                  }
+                },
+                {
+                  "type": "BUTTONS",
+                  "buttons": [
+                    {
+                      "text": "Apply Now",
+                      "type": "QUICK_REPLY"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "whole_template_body": {
+          "name": "happyclients1",
+          "type": "media_card_carousel",
+          "category": "MARKETING",
+          "language": "en",
+          "components": [
+            {
+              "text": "📸 Here are some of our proud achievers! 👇\n",
+              "type": "BODY"
+            },
+            {
+              "type": "carousel",
+              "cards": [
+                {
+                  "components": [
+                    {
+                      "text": "Our commitment to 100% placement assistance ensures that every student gets the right guidance, from resume building to interview preparation.\n",
+                      "type": "BODY"
+                    },
+                    {
+                      "url": "https://ats-neoito.s3.amazonaws.com/documents/202503240937008580/DgX_-_Convocation_Thumbnail_2.png",
+                      "type": "HEADER",
+                      "format": "IMAGE",
+                      "example": {
+                        "header_handle": [
+                          "4:RGdYXy1fQ29udm9jYXRpb25fVGh1bWJuYWlsXzIucG5n:aW1hZ2UvcG5n:ARbpt16H2H8N5N9fqXYOMhpX5omV6T0V9QTyXv-A-D9hENEllhyFGHYQOJnr3NXr_4gIgNt0p_pLro2JnGXGNHM4TgINjZ2ytY0AdK3aU_UOBg:e:1743154633:610849918265802:61566763149303:ARasB2B6NlbVDWMs_b8\n4:RGdYXy1fQ29udm9jYXRpb25fVGh1bWJuYWlsXzIucG5n:aW1hZ2UvcG5n:ARaq3L9VqOjhaTkZ5nsD54OH7sE4u5K8lPE2ow1qmTbRdPEddd2Bp1I_F9_pej78LXB5EUTWzGmhaKBKpCqxf4k97XVgN7iKLicFI2Lk7KDONQ:e:1743154633:610849918265802:61566763149303:ARZmBYdXoP070LYsDLc\n4:RGdYXy1fQ29udm9jYXRpb25fVGh1bWJuYWlsXzIucG5n:aW1hZ2UvcG5n:ARa0NPH-fUEqfG0LgDEVaV-9XzTwiTGilPI978GUN_I1rn46Ip-RBgj8SgcFKTfe3rgC8eRICfnsS1Jq5mFAfFkKR8l1giNC6F9DiJdKcnitLA:e:1743154633:610849918265802:61566763149303:ARaoNVxhrjPFa-pfhmg"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "BUTTONS",
+                      "buttons": [
+                        {
+                          "text": "Apply Now",
+                          "type": "QUICK_REPLY"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "components": [
+                    {
+                      "text": "From resume preparation to mock interviews, the guidance helped me land my dream job in just two months.\n",
+                      "type": "BODY"
+                    },
+                    {
+                      "url": "https://ats-neoito.s3.amazonaws.com/documents/202503240937311280/Artboard_1_%283%29_%281%29.jpg",
+                      "type": "HEADER",
+                      "format": "IMAGE",
+                      "example": {
+                        "header_handle": [
+                          "4:QXJ0Ym9hcmRfMV8oMylfKDEpLmpwZw==:aW1hZ2UvanBlZw==:ARZQRG9MUsWCuXFzVELikywvKEcYRwkZiqkRtdRrlWoV-A80X0jdsz4Tjp7FyW2FWnOybyBGY4b89mrGW2540iNGp6bc2K0y27mYkVzPI7Pu1Q:e:1743154654:610849918265802:61566763149303:ARbnXkzDlHkxEGABnpk"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "BUTTONS",
+                      "buttons": [
+                        {
+                          "text": "Apply Now",
+                          "type": "QUICK_REPLY"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "components": [
+                    {
+                      "text": "The practical exposure and real-world projects gave me the confidence to crack my interviews easily.\n",
+                      "type": "BODY"
+                    },
+                    {
+                      "url": "https://ats-neoito.s3.amazonaws.com/documents/202503240938168310/Artboard_2_%282%29.jpg",
+                      "type": "HEADER",
+                      "format": "IMAGE",
+                      "example": {
+                        "header_handle": [
+                          "4:QXJ0Ym9hcmRfMl8oMikuanBn:aW1hZ2UvanBlZw==:ARZafg6HUYAww4j-wQrZgv7xBTOAkgapiLAHKvr2RRoMgy8H7rJvw6a7lcLfyghsxCaY4ZpNJBPdGrYDNGWXKk3lTcNdB8ADCDuAg5r_ytTBDQ:e:1743154702:610849918265802:61566763149303:ARaijutOarWMxlO2o3Y"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "BUTTONS",
+                      "buttons": [
+                        {
+                          "text": "Apply Now",
+                          "type": "QUICK_REPLY"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "components": [
+                    {
+                      "text": "The expert trainers, hands-on learning, and placement assistance made all the difference.\n",
+                      "type": "BODY"
+                    },
+                    {
+                      "url": "https://ats-neoito.s3.amazonaws.com/documents/202503240938485840/Artboard_3_%281%29.jpg",
+                      "type": "HEADER",
+                      "format": "IMAGE",
+                      "example": {
+                        "header_handle": [
+                          "4:QXJ0Ym9hcmRfM18oMSkuanBn:aW1hZ2UvanBlZw==:ARaoq9gH88e8IR2Ezz-oidNsczm2hHrwK4IqgA4pZlgbkcVVpqg3MFKv0TtMtgRYuxoGxcWb-ZkRLO7A9zOltEtitwnVkCLhJUdkDbysK5sUmw:e:1743154734:610849918265802:61566763149303:ARZZe5H3Fu9CVrSpooE"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "BUTTONS",
+                      "buttons": [
+                        {
+                          "text": "Apply Now",
+                          "type": "QUICK_REPLY"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "lang_label": "English",
+          "category_id": "3",
+          "language_id": "15"
+        },
+        "carousel_params": []
+      }
+    },
+    "type": "template",
+    "nextId": "e2e078c1-27e3-4ef4-b601-901cac4ecf27"
+  }
+}

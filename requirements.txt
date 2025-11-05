@@ -1,0 +1,6 @@
+langchain
+dotenv
+langchain-openai
+fastapi
+pandas
+numpy
